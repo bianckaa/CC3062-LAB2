@@ -1,15 +1,21 @@
-/* FADE */
+/* FADE IN - entrada de la tarjeta principal */
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .content-card {
-  animation: fadeIn 0.6s ease;
+  animation: fadeIn var(--transition-slow) ease-out;
 }
 
-/* SLIDE */
+/* SLIDE UP - entrada de los botones */
 
 @keyframes slideUp {
   from {
@@ -23,17 +29,54 @@
 }
 
 .btn-choice {
-  animation: slideUp 0.5s ease;
+  animation: slideUp var(--transition-normal) ease-out;
 }
 
-/* GLOW FINAL */
+/* TYPING - efecto maquina de escribir */
+/* Agregar class="story-text" al elemento de texto */
+
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+.story-text {
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(40, end);
+}
+
+/* FLOAT - elemento decorativo que levita */
+/* Usar en imagenes o particulas: class="particle" */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+}
+
+.particle {
+  position: absolute;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* GLOW - brillo en el final bueno */
 
 @keyframes glow {
-  0% { box-shadow: 0 0 0px var(--color-final-accent); }
-  50% { box-shadow: 0 0 15px var(--color-final-accent); }
-  100% { box-shadow: 0 0 0px var(--color-final-accent); }
+  0%, 100% { box-shadow: 0 0 4px var(--color-final-accent); }
+  50%       { box-shadow: 0 0 20px var(--color-final-accent); }
 }
 
 .state-final .content-card {
-  animation: glow 2s infinite;
+  animation: glow 2s ease-in-out infinite;
+}
+
+/* PULSE - boton de decision critica */
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0   rgba(192, 57, 43, 0.4); }
+  50%       { box-shadow: 0 0 0 8px rgba(192, 57, 43, 0); }
 }

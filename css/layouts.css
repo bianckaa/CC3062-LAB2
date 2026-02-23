@@ -1,4 +1,4 @@
-/* WRAPPER */
+/* WRAPPER PRINCIPAL */
 
 .page-wrapper {
   min-height: 100vh;
@@ -13,43 +13,43 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: var(--space-lg);
+  padding: var(--spacing-sm);
 }
 
-/* TARJETA */
+/* TARJETA DE CONTENIDO */
 
 .content-card {
-  max-width: 650px;
   width: 100%;
-  background-color: var(--color-surface);
-  padding: var(--space-lg);
+  background-color: var(--bg-surface);
+  padding: var(--spacing-md);
   border-radius: var(--border-radius);
   border: 1px solid var(--color-secondary);
+  color: var(--color-primary);
 
   display: flex;
   flex-direction: column;
-  gap: var(--space-md);
+  gap: var(--spacing-md);
 }
 
-/* LISTA OPCIONES */
+/* LISTA DE OPCIONES */
 
 .choices-list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-sm);
+  gap: var(--spacing-sm);
 }
 
 /* FOOTER */
 
 .site-footer {
   text-align: center;
-  padding: var(--space-sm);
+  padding: var(--spacing-sm);
   background-color: var(--color-primary);
   color: var(--color-accent);
   font-size: 0.9rem;
 }
 
-/* FONDO INDEX */
+/* FONDOS ESPECIALES */
 
 .index-bg {
   background-image: url("../assets/images/fondo-index.jpg");
@@ -58,14 +58,54 @@
   background-repeat: no-repeat;
 }
 
-/* ESTADOS */
+/* ESTADOS DE LA HISTORIA */
 
 .state-decision {
-  background-color: var(--color-decision-bg);
+  background-color: var(--bg-decision);
   color: white;
 }
 
 .state-final {
-  background-color: var(--color-final-bg);
+  background-color: var(--bg-final-positivo);
   color: white;
+}
+
+.state-final-malo {
+  background-color: var(--bg-final-negativo);
+  color: white;
+}
+
+.state-final-neutro {
+  background-color: var(--bg-final-neutro);
+  color: white;
+}
+
+/* RESPONSIVE - TABLET (600px o mas) */
+
+@media (min-width: 600px) {
+
+  .page-main {
+    padding: var(--spacing-lg);
+  }
+
+  .content-card {
+    max-width: 620px;
+    padding: var(--spacing-lg);
+  }
+
+  /* Grid de 2 columnas para las opciones */
+  .choices-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-sm);
+  }
+}
+
+/* RESPONSIVE - DESKTOP (960px o mas) */
+
+@media (min-width: 960px) {
+
+  .content-card {
+    max-width: 740px;
+  }
 }

@@ -1,31 +1,39 @@
 :root {
 
-  /* COLORES PRINCIPALES */
-  --color-primary: #8B5E3C;
-  --color-secondary: #D4A96A;
-  --color-accent: #F0D080;
+  /* Colores principales */
+  --color-primary:          #8B5E3C;
+  --color-secondary:        #D4A96A;
+  --color-accent:           #F0D080;
+  --color-danger:           #C0392B;
 
-  /* FONDOS */
-  --color-bg: #FDF6E3;
-  --color-surface: #FAF0D0;
+  /* Fondos por estado de la historia */
+  --bg-inicio:              #FDF6E3;
+  --bg-surface:             #FAF0D0;
+  --bg-decision:            #2C1F14;
+  --bg-final-positivo:      #1A2E18;
+  --bg-final-negativo:      #2C2C2C;
+  --bg-final-neutro:        #3D2B1A;
 
-  /* DECISION */
-  --color-decision-bg: #2C1F14;
-  --color-decision-accent: #C8902A;
+  /* Acentos por estado */
+  --color-decision-accent:  #C8902A;
+  --color-final-accent:     #4CAF50;
 
-  /* FINAL */
-  --color-final-bg: #1A2E18;
-  --color-final-accent: #4CAF50;
+  /* Tipografías */
+  --font-heading:           'Playfair Display', serif;
+  --font-body:              'Lora', serif;
+  --font-interactive:       'Lora', system-ui;
 
-  /* TIPOGRAFIA */
-  --font-heading: 'Playfair Display', serif;
-  --font-body: 'Lora', serif;
+  /* Espaciado */
+  --spacing-xs:             0.5rem;
+  --spacing-sm:             1rem;
+  --spacing-md:             2rem;
+  --spacing-lg:             3rem;
 
-  /* ESPACIADO */
-  --space-sm: 1rem;
-  --space-md: 1.5rem;
-  --space-lg: 2rem;
+  /* Bordes */
+  --border-radius:          6px;
 
-  /* BORDES */
-  --border-radius: 6px;
+  /* Transiciones */
+  --transition-fast:        200ms ease-in-out;
+  --transition-normal:      400ms ease-in-out;
+  --transition-slow:        600ms ease-in-out;
 }
