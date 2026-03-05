@@ -1,0 +1,31 @@
+:root {
+
+  /* COLORES PRINCIPALES */
+  --color-primary: #8B5E3C;
+  --color-secondary: #D4A96A;
+  --color-accent: #F0D080;
+
+  /* FONDOS */
+  --color-bg: #FDF6E3;
+  --color-surface: #FAF0D0;
+
+  /* DECISION */
+  --color-decision-bg: #2C1F14;
+  --color-decision-accent: #C8902A;
+
+  /* FINAL */
+  --color-final-bg: #1A2E18;
+  --color-final-accent: #4CAF50;
+
+  /* TIPOGRAFIA */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lora', serif;
+
+  /* ESPACIADO */
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+
+  /* BORDES */
+  --border-radius: 6px;
+}

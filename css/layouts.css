@@ -1,0 +1,71 @@
+/* WRAPPER */
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* MAIN */
+
+.page-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-lg);
+}
+
+/* TARJETA */
+
+.content-card {
+  max-width: 650px;
+  width: 100%;
+  background-color: var(--color-surface);
+  padding: var(--space-lg);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--color-secondary);
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* LISTA OPCIONES */
+
+.choices-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+/* FOOTER */
+
+.site-footer {
+  text-align: center;
+  padding: var(--space-sm);
+  background-color: var(--color-primary);
+  color: var(--color-accent);
+  font-size: 0.9rem;
+}
+
+/* FONDO INDEX */
+
+.index-bg {
+  background-image: url("../assets/images/fondo-index.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ESTADOS */
+
+.state-decision {
+  background-color: var(--color-decision-bg);
+  color: white;
+}
+
+.state-final {
+  background-color: var(--color-final-bg);
+  color: white;
+}
